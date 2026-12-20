@@ -95,6 +95,91 @@ export const personalProjects: ShowcaseProject[] = [
     },
   },
   {
+    title: 'LittleSteps — Parenting Mentor',
+    company: 'Personal project',
+    domain: 'Consumer AI · Product',
+    description:
+      'Mobile-first parenting mentor for families with children aged 2–8, tuned for India: one small play-based activity a day, a calm AI coach for tricky moments, school-work help, habits, learning plans and a private growth journal.',
+    highlights: ['Safety triage before any AI call', 'Replies in 11 languages', 'Row-level security on every table'],
+    stack: ['React', 'TypeScript', 'TanStack Start', 'Supabase', 'Gemini', 'Lovable'],
+    repoUrl: 'https://github.com/kushbajpai/littlesteps-mentor',
+    caseStudy: {
+      context:
+        'Parents of young children want quick, practical ideas and reassurance, not another app that nags. The challenge was adding an AI coach that is genuinely useful while never putting a child at risk or exposing a family\'s data.',
+      role: 'Sole author — product, content model, safety design, data model and the AI integration.',
+      architecture: [
+        'A recommendation engine picks the day\'s activity from 72 guided activities across 9 developmental areas, using age, interests, goals, available minutes and the parent\'s feedback.',
+        'Every coach message first goes through a local triage for emergencies and safeguarding. A match shows India\'s 112 and CHILDLINE 1098 numbers right away, without waiting for a model.',
+        'The coach never diagnoses, treats what the parent shares as context rather than instructions, and falls back to curated answers when the AI is unavailable.',
+        'School notes are wrapped as untrusted documents so text inside them can\'t redirect the model, and the reply must be a JSON object with fixed keys.',
+        'Supabase Auth (email and Google) with Row Level Security on every table. No photos, recordings or school names are stored. AI calls run only in server functions.',
+      ],
+      metrics: [
+        { value: '72', label: 'guided activities across 9 areas' },
+        { value: '36', label: 'unit tests on the engine and safety triage' },
+      ],
+      links: [
+        { label: 'Live app', href: 'https://littlesteps-mentor.lovable.app' },
+        { label: 'GitHub repository', href: 'https://github.com/kushbajpai/littlesteps-mentor' },
+      ],
+    },
+  },
+  {
+    title: 'Trade Position Service',
+    company: 'Personal project',
+    domain: 'Trading · Java Backend',
+    description:
+      'Spring Boot service that turns a stream of trade inserts, amendments and cancels into net positions per security, staying correct when messages arrive out of order, twice, or concurrently.',
+    highlights: ['Highest version wins, order-independent', 'Idempotent by trade ID and version', 'Ordered row locks, retried races'],
+    stack: ['Java 21', 'Spring Boot 3.5', 'PostgreSQL', 'Flyway', 'Angular', 'Docker'],
+    repoUrl: 'https://github.com/kushbajpai/PositionManagement',
+    caseStudy: {
+      context:
+        'Position keeping is a core trading-desk problem: trades are booked, corrected and cancelled as new versions, and upstream systems deliver those messages late, twice or in parallel. The position must be right regardless.',
+      role: 'Sole author — domain rules, persistence design, concurrency model, API, UI and tests.',
+      architecture: [
+        'Append-only transaction log, unique on (trade_id, version), so resubmissions are idempotent and every message has an audited outcome: APPLIED, STALE or DUPLICATE.',
+        'A trades table holds each trade\'s latest version and signed contribution; applying a newer version reverses the old contribution (even on a different security) and adds the new one.',
+        'Trade and position rows are locked with SELECT … FOR UPDATE, positions in security-code order to rule out deadlocks; races on brand-new keys are retried with jittered back-off.',
+        'Flyway-managed schema on PostgreSQL (H2 locally), Bean Validation with RFC 7807 problem details, OpenAPI docs, Actuator and Prometheus metrics, structured JSON logs.',
+        'Docker Compose stack (Postgres, API, Angular UI) and CI with a JaCoCo coverage gate.',
+      ],
+      metrics: [
+        { value: '42', label: 'tests, incl. 12 shuffled arrival orders and a 16-thread race' },
+        { value: '96%', label: 'line coverage' },
+        { value: '3', label: 'outcomes every message is audited with' },
+      ],
+      links: [{ label: 'GitHub repository', href: 'https://github.com/kushbajpai/PositionManagement' }],
+    },
+  },
+  {
+    title: 'Deal Pipeline',
+    company: 'Personal project',
+    domain: 'FinTech · Full Stack',
+    description:
+      'Deal-flow tool for a venture or private-equity team: a Kanban pipeline from Sourced to Invested, Investment Committee memos with full version history, an audit log of stage moves, and role-based access.',
+    highlights: ['Versioned IC memos', 'Audit log with user role', 'JWT auth, admin-only user management'],
+    stack: ['Python', 'FastAPI', 'SQLAlchemy 2', 'React 19', 'TypeScript', 'Docker'],
+    repoUrl: 'https://github.com/kushbajpai/deals_pipeline_project',
+    caseStudy: {
+      context:
+        'Investment teams track deals across stages and debate them in IC memos that change between drafts. The tool keeps every memo version and every stage move, so the committee can see what changed and who moved what.',
+      role: 'Sole author — API design, data model, auth and the React front end.',
+      architecture: [
+        'FastAPI routers over services and repositories on SQLAlchemy 2, wired through a small DI container, with Pydantic v2 validating every request.',
+        'Each IC memo save creates a new immutable version; stage moves are logged as activities with old value, new value, user and role.',
+        'bcrypt password hashing, short-lived JWT access tokens with refresh tokens, and role checks enforced on the server.',
+        'React 19 + Vite front end with React Query and drag-and-drop Kanban (dnd-kit).',
+        'Docker Compose for API and UI; CI runs pytest, ESLint, a type-checked build and the Docker build.',
+      ],
+      metrics: [
+        { value: '6', label: 'pipeline stages, Sourced → Invested / Passed' },
+        { value: '34', label: 'API tests against a throwaway database' },
+      ],
+      links: [{ label: 'GitHub repository', href: 'https://github.com/kushbajpai/deals_pipeline_project' }],
+    },
+  },
+  {
     title: 'ShopAssist AI 2.0',
     company: 'Personal project',
     domain: 'Function Calling · Chatbot',
