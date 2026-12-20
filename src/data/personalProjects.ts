@@ -132,7 +132,7 @@ export const personalProjects: ShowcaseProject[] = [
       'Spring Boot service that turns a stream of trade inserts, amendments and cancels into net positions per security, staying correct when messages arrive out of order, twice, or concurrently.',
     highlights: ['Highest version wins, order-independent', 'Idempotent by trade ID and version', 'Ordered row locks, retried races'],
     stack: ['Java 21', 'Spring Boot 3.5', 'PostgreSQL', 'Flyway', 'Angular', 'Docker'],
-    repoUrl: 'https://github.com/kushbajpai/PositionManagement',
+    repoUrl: 'https://github.com/kushbajpai/trade-position-service',
     caseStudy: {
       context:
         'Position keeping is a core trading-desk problem: trades are booked, corrected and cancelled as new versions, and upstream systems deliver those messages late, twice or in parallel. The position must be right regardless.',
@@ -149,7 +149,7 @@ export const personalProjects: ShowcaseProject[] = [
         { value: '96%', label: 'line coverage' },
         { value: '3', label: 'outcomes every message is audited with' },
       ],
-      links: [{ label: 'GitHub repository', href: 'https://github.com/kushbajpai/PositionManagement' }],
+      links: [{ label: 'GitHub repository', href: 'https://github.com/kushbajpai/trade-position-service' }],
     },
   },
   {
@@ -160,7 +160,7 @@ export const personalProjects: ShowcaseProject[] = [
       'Deal-flow tool for a venture or private-equity team: a Kanban pipeline from Sourced to Invested, Investment Committee memos with full version history, an audit log of stage moves, and role-based access.',
     highlights: ['Versioned IC memos', 'Audit log with user role', 'JWT auth, admin-only user management'],
     stack: ['Python', 'FastAPI', 'SQLAlchemy 2', 'React 19', 'TypeScript', 'Docker'],
-    repoUrl: 'https://github.com/kushbajpai/deals_pipeline_project',
+    repoUrl: 'https://github.com/kushbajpai/deal-pipeline',
     caseStudy: {
       context:
         'Investment teams track deals across stages and debate them in IC memos that change between drafts. The tool keeps every memo version and every stage move, so the committee can see what changed and who moved what.',
@@ -176,7 +176,7 @@ export const personalProjects: ShowcaseProject[] = [
         { value: '6', label: 'pipeline stages, Sourced → Invested / Passed' },
         { value: '34', label: 'API tests against a throwaway database' },
       ],
-      links: [{ label: 'GitHub repository', href: 'https://github.com/kushbajpai/deals_pipeline_project' }],
+      links: [{ label: 'GitHub repository', href: 'https://github.com/kushbajpai/deal-pipeline' }],
     },
   },
   {
