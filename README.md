@@ -33,7 +33,8 @@ src/
     profile.ts                 hero, about, stats, socials, contact, footer copy
     skills.ts                  skill groups & pills (order = display order)
     experience.ts              timeline + subheadline
-    projects.ts                project cards + case-study modal content
+    projects.ts                enterprise project cards + case-study modal content
+    personalProjects.ts        personal/public GitHub projects (same shape + repoUrl)
     education.ts               education, certifications, achievements
   components/
     portfolio-site/            Hero, About, Skills, ExperienceTimeline, ProjectsGrid, ...

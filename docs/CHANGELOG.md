@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — Personal projects
+- New **Personal projects** section (nav: "Personal") with five public builds: TalentLens RAG Resume Screener, GenAI Everyday Apps, Agents From Scratch, ShopAssist AI 2.0, Plate & Pace.
+- Card and case-study modal extracted into shared components (`ProjectCard`, `CaseStudyDialog`); cards link to GitHub, modals support an "Honest limitations" note.
+- Deliberately excluded: forks, UpGrad course assignments, and repos without documentation.
+
 ## 1.0.0 — Forward Deployed Engineer & AI Solution Architect positioning
 
 ### Fixes

@@ -25,6 +25,9 @@ caseStudy: {
 ```
 If `links` is omitted, the modal shows a "confidential enterprise system" note. Only add metrics you can stand behind.
 
+## Personal projects
+`src/data/personalProjects.ts` — same shape as enterprise projects plus `repoUrl` (GitHub link on the card) and an optional `caseStudy.limitations` note. Take facts and numbers from each repo's README; leave out forks, course assignments and undocumented repos.
+
 ## Education, certifications, achievements
 `src/data/education.ts`.
 

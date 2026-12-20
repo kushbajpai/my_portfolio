@@ -5,6 +5,7 @@ import { About } from '@/components/portfolio-site/About';
 import { Skills } from '@/components/portfolio-site/Skills';
 import { ExperienceTimeline } from '@/components/portfolio-site/ExperienceTimeline';
 import { ProjectsGrid } from '@/components/portfolio-site/ProjectsGrid';
+import { PersonalProjects } from '@/components/portfolio-site/PersonalProjects';
 import { EducationAchievements } from '@/components/portfolio-site/EducationAchievements';
 import { ContactSection } from '@/components/portfolio-site/ContactSection';
 
@@ -23,6 +24,7 @@ const App = () => (
       <Skills />
       <ExperienceTimeline />
       <ProjectsGrid />
+      <PersonalProjects />
       <EducationAchievements />
       <ContactSection />
     </main>

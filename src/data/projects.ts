@@ -9,6 +9,8 @@ export interface CaseStudy {
   metrics: { value: string; label: string }[];
   /** Public links (GitHub, write-ups). Leave empty for confidential enterprise work. */
   links?: { label: string; href: string }[];
+  /** Optional honest-limitations note (used by personal projects). */
+  limitations?: string;
 }
 
 export interface ShowcaseProject {
@@ -18,6 +20,8 @@ export interface ShowcaseProject {
   description: string;
   highlights: string[];
   stack: string[];
+  /** Public GitHub repository, shown on the card (personal projects). */
+  repoUrl?: string;
   caseStudy: CaseStudy;
 }
 
