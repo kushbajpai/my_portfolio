@@ -95,6 +95,36 @@ export const personalProjects: ShowcaseProject[] = [
     },
   },
   {
+    title: 'LittleSteps — Parenting Mentor',
+    company: 'Personal project',
+    domain: 'Consumer AI · Product',
+    description:
+      'Mobile-first parenting mentor for families with children aged 2–8, tuned for India: one small play-based activity a day, a calm AI coach for tricky moments, school-work help, habits, learning plans and a private growth journal.',
+    highlights: ['Safety triage before any AI call', 'Replies in 11 languages', 'Row-level security on every table'],
+    stack: ['React', 'TypeScript', 'TanStack Start', 'Supabase', 'Gemini', 'Lovable'],
+    repoUrl: 'https://github.com/kushbajpai/littlesteps-mentor',
+    caseStudy: {
+      context:
+        'Parents of young children want quick, practical ideas and reassurance, not another app that nags. The challenge was adding an AI coach that is genuinely useful while never putting a child at risk or exposing a family\'s data.',
+      role: 'Sole author — product, content model, safety design, data model and the AI integration.',
+      architecture: [
+        'A recommendation engine picks the day\'s activity from 72 guided activities across 9 developmental areas, using age, interests, goals, available minutes and the parent\'s feedback.',
+        'Every coach message first goes through a local triage for emergencies and safeguarding. A match shows India\'s 112 and CHILDLINE 1098 numbers right away, without waiting for a model.',
+        'The coach never diagnoses, treats what the parent shares as context rather than instructions, and falls back to curated answers when the AI is unavailable.',
+        'School notes are wrapped as untrusted documents so text inside them can\'t redirect the model, and the reply must be a JSON object with fixed keys.',
+        'Supabase Auth (email and Google) with Row Level Security on every table. No photos, recordings or school names are stored. AI calls run only in server functions.',
+      ],
+      metrics: [
+        { value: '72', label: 'guided activities across 9 areas' },
+        { value: '36', label: 'unit tests on the engine and safety triage' },
+      ],
+      links: [
+        { label: 'Live app', href: 'https://littlesteps-mentor.lovable.app' },
+        { label: 'GitHub repository', href: 'https://github.com/kushbajpai/littlesteps-mentor' },
+      ],
+    },
+  },
+  {
     title: 'Trade Position Service',
     company: 'Personal project',
     domain: 'Trading · Java Backend',
