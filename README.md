@@ -4,6 +4,12 @@ Personal portfolio for **Kushagra Bajpai — Forward Deployed Engineer & AI Solu
 
 Built with **React 18 · TypeScript · Vite · Tailwind CSS v4 · Framer Motion · Radix UI**. Originally scaffolded in [Lovable](https://lovable.dev/projects/6634b09c-fe1f-4d41-9270-1559a47b653e); this repository is the clean, self-contained source you can run anywhere.
 
+## Live demo
+
+**[▶ Open the portfolio as a Claude artifact](https://claude.ai/artifact/QsDM2kZdrMEANGPNZqdead)** — the full site, running in Claude with nothing to install. (Visible to people the artifact is shared with in Claude.)
+
+Rebuild/update it from this repo: `npm run build:artifact`, then publish the contents of `dist-artifact/` (see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md#claude-artifact)).
+
 ## Quick start
 
 Requires **Node.js 18+** (tested on Node 22).
@@ -19,6 +25,7 @@ npm run dev        # http://localhost:8080
 | --- | --- |
 | `npm run dev` | Dev server with hot reload (port 8080) |
 | `npm run build` | Type-check + production build into `dist/` |
+| `npm run build:artifact` | Build the Claude-artifact bundle into `dist-artifact/` |
 | `npm run preview` | Serve the production build locally |
 | `npm run typecheck` | TypeScript check only |
 

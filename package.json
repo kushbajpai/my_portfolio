@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "build:dev": "vite build --mode development",
+    "build:artifact": "tsc --noEmit && vite build --mode artifact --base ./ --outDir dist-artifact --emptyOutDir && node scripts/postbuild-artifact.mjs",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview"
   },
