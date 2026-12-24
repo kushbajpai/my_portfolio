@@ -22,7 +22,7 @@ export function EducationAchievements() {
                 </div>
                 <div className="text-xs text-muted-foreground sm:text-right">
                   <div>{e.period}</div>
-                  <div className="text-primary">{e.score}</div>
+                  {e.score && <div className="text-primary">{e.score}</div>}
                 </div>
               </li>
             ))}

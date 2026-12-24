@@ -1,6 +1,14 @@
-export const skillGroups = [
+interface SkillGroup {
+  title: string;
+  /** Titles from projects.ts / personalProjects.ts whose stack or case study uses skills in this group. */
+  usedIn?: string[];
+  items: string[];
+}
+
+export const skillGroups: SkillGroup[] = [
   {
     title: 'AI / ML & Agentic Architecture',
+    usedIn: ['Smart Platform', 'TalentLens — RAG Resume Screener', 'Agents From Scratch'],
     items: [
       'Agentic AI',
       'Tool/Function Calling',
@@ -23,10 +31,12 @@ export const skillGroups = [
   },
   {
     title: 'Languages',
+    usedIn: ['Inbox Manager', 'GenAI Everyday Apps'],
     items: ['Python', 'Java 11+', 'JavaScript', 'SQL'],
   },
   {
     title: 'Java & Enterprise Backend',
+    usedIn: ['Inbox Manager', 'Trade Position Service'],
     items: [
       'Spring Boot',
       'Spring MVC',
@@ -42,6 +52,7 @@ export const skillGroups = [
   },
   {
     title: 'Databases & Search Grounding',
+    usedIn: ['Smart Platform', 'Inbox Manager'],
     items: ['Elasticsearch', 'Redis', 'MongoDB', 'DB2', 'Greenplum'],
   },
   {
@@ -50,10 +61,12 @@ export const skillGroups = [
   },
   {
     title: 'Messaging & Observability',
+    usedIn: ['Inbox Manager'],
     items: ['Kafka', 'MQ', 'Splunk', 'OpenTelemetry', 'Distributed Tracing', 'Logging & Metrics'],
   },
   {
     title: 'Frontend',
+    usedIn: ['DocXpress', 'Deal Pipeline', 'LittleSteps — Parenting Mentor'],
     items: ['React.js', 'Context', 'Redux', 'React Query', 'Hooks', 'Angular 12+'],
   },
 ];

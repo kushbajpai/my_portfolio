@@ -11,7 +11,7 @@ All content is data-driven — edit `src/data/*.ts`, save, and the dev server ho
 `src/data/pipeline.ts` — the sample message and the five steps. Keep the message invented; never paste a real one.
 
 ## Skills
-`src/data/skills.ts` — an ordered array of `{ title, items[] }`. Add a skill by appending to `items`.
+`src/data/skills.ts` — an ordered array of `{ title, items[] }`. Add a skill by appending to `items`. `usedIn` lists project titles that show the group in use.
 
 ## Experience
 `src/data/experience.ts` — `experienceSubheadline` plus an array of roles (`role, company, location, period, projects, bullets, stack`). `careerSpans` drives the timeline bar.

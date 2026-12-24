@@ -2,11 +2,11 @@ export const profile = {
   name: 'Kushagra Bajpai',
   firstName: 'Kushagra',
   lastName: 'Bajpai',
-  role: 'Forward Deployed Engineer & AI Solution Architect',
+  role: 'Software Engineering Lead',
   greeting: "Hi, I'm Kushagra Bajpai.",
   headline: 'I take AI agents from prototype to production in banking.',
   heroSubheadline:
-    'Forward Deployed Engineer and AI Solution Architect in Mumbai, working in Python and Java/Spring Boot.',
+    'Software Engineering Lead in Mumbai, working in Python and Java/Spring Boot. Open to Forward Deployed Engineer and AI Architect roles.',
   /** Optional portrait for the About section, e.g. './kushagra.jpg' in public/. Shows the monogram when empty. */
   photoUrl: '',
   location: 'Mumbai, India',
@@ -21,11 +21,11 @@ export const profile = {
   },
   stats: [
     { value: '13+', label: 'years in banking and fintech systems' },
-    { value: '44K+', label: 'engineering hours saved a year (estimate)' },
+    { value: '44K+', label: 'estimated operations staff hours saved a year' },
     { value: '40%', label: 'less email processing time' },
     { value: '50+', label: 'engineers mentored' },
   ],
-  aboutTitle: 'AI architect, forward-deployed builder, mentor',
+  aboutTitle: 'I build AI systems alongside the teams who use them',
   about: [
     'I work directly with operations teams across India, the US and Europe to turn ambiguous business problems into production systems. Today that means GenAI agents, search grounding and NLP pipelines at Morgan Stanley, after JPMorgan Chase and Infosys.',
     'I also help a global engineering group use Claude Code, GitHub Copilot and OpenAI Codex safely, with a secure-coding checklist, mandatory peer review and automated test gates.',
@@ -36,5 +36,5 @@ export const profile = {
     currently:
       'Software Engineering Lead shipping production GenAI automation at Morgan Stanley. Open to conversations on Forward Deployed Engineering, AI Solution Architecture, Agentic AI/RAG in regulated environments, and enterprise Java + Python integrations.',
   },
-  footerRoleLine: 'Forward Deployed Engineer & AI Solution Architect · Mumbai, India',
+  footerRoleLine: 'Software Engineering Lead · Mumbai, India',
 };

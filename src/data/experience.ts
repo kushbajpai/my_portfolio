@@ -3,7 +3,7 @@ export const experienceSubheadline =
 
 export const experience = [
   {
-    role: 'Software Engineering Lead (Director) / Manager',
+    role: 'Software Engineering Lead',
     company: 'Morgan Stanley Advantage Services',
     location: 'Mumbai, India',
     period: 'Oct 2019 — Present',
@@ -12,8 +12,8 @@ export const experience = [
       'Inbox Manager — Intelligent Email Processing & Automation',
     ],
     bullets: [
-      'Lead 4-5 engineers within a 12-15 engineer global team; architected Java/Spring Boot and Python (FastAPI) microservices that cut email processing time by 40% and save 44,000+ engineering hours annually.',
-      'Built LLM-powered workflows combining agentic tool/function-calling with prompt-engineered entity & intent-recognition, using structured output schemas and similarity-search grounding to improve extraction accuracy and reduce hallucination.',
+      'Lead 4-5 engineers within a 12-15 engineer global team; architected Java/Spring Boot and Python (FastAPI) microservices, connected by Kafka event flows, that cut email processing time by 40%.',
+      'Built LLM-powered workflows with LangChain, combining agentic tool/function-calling with prompt-engineered entity & intent-recognition, using structured output schemas and similarity-search grounding to improve extraction accuracy and reduce hallucination.',
       'Designed and tuned Redis and Elasticsearch indices powering similarity search over historical case data for AI-assisted classification and grounding.',
       'Drove team-wide adoption of GitHub Copilot, Claude Code, and OpenAI Codex for refactoring, test generation and documentation — with a secure-coding checklist, mandatory peer review, and automated test gating.',
       'Set responsible-AI standards: data-sensitivity handling for LLM inputs/outputs and verification of AI-generated code, adopted across the global engineering group.',
