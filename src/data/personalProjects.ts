@@ -2,13 +2,25 @@ import type { ShowcaseProject } from './projects';
 
 export type { ShowcaseProject };
 
+export interface PersonalProject extends ShowcaseProject {
+  category: 'ai' | 'backend' | 'app';
+}
+
+export const projectFilters: { id: PersonalProject['category'] | 'all'; label: string }[] = [
+  { id: 'all', label: 'All' },
+  { id: 'ai', label: 'Agents and RAG' },
+  { id: 'backend', label: 'Backend' },
+  { id: 'app', label: 'Apps' },
+];
+
 /**
  * Personal, public projects. Facts and figures are taken from each repository's own README.
  * Not included on purpose: forks, course assignments, empty/undocumented repos.
  */
-export const personalProjects: ShowcaseProject[] = [
+export const personalProjects: PersonalProject[] = [
   {
     title: 'TalentLens — RAG Resume Screener',
+    category: 'ai',
     company: 'Personal project',
     domain: 'RAG · Retrieval Engineering',
     description:
@@ -40,6 +52,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'GenAI Everyday Apps',
+    category: 'ai',
     company: 'Personal project',
     domain: 'GenAI · Production Patterns',
     description:
@@ -67,6 +80,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Agents From Scratch',
+    category: 'ai',
     company: 'Personal project',
     domain: 'Agentic AI · Evals',
     description:
@@ -96,6 +110,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'LittleSteps — Parenting Mentor',
+    category: 'app',
     company: 'Personal project',
     domain: 'Consumer AI · Product',
     description:
@@ -126,6 +141,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Trade Position Service',
+    category: 'backend',
     company: 'Personal project',
     domain: 'Trading · Java Backend',
     description:
@@ -154,6 +170,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Deal Pipeline',
+    category: 'backend',
     company: 'Personal project',
     domain: 'FinTech · Full Stack',
     description:
@@ -181,6 +198,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'ShopAssist AI 2.0',
+    category: 'ai',
     company: 'Personal project',
     domain: 'Function Calling · Chatbot',
     description:
@@ -204,6 +222,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Plate & Pace',
+    category: 'app',
     company: 'Personal project',
     domain: 'AI-assisted Logging · Product',
     description:

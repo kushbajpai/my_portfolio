@@ -1,32 +1,27 @@
 import { profile } from '@/data/profile';
-import { Reveal } from '@/components/ui/Reveal';
-import { Section } from './Section';
 
 export function About() {
   return (
-    <Section id="about" eyebrow="About" title={profile.aboutTitle}>
-      <div className="grid lg:grid-cols-5 gap-12 items-start">
-        <div className="lg:col-span-3 space-y-5 text-base sm:text-lg text-muted-foreground leading-relaxed">
-          {profile.about.map((p, i) => (
-            <Reveal as="p" key={i} delay={i * 0.08}>
-              {p}
-            </Reveal>
-          ))}
+    <section id="about" className="scroll-mt-16 py-16 sm:py-24">
+      <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 md:grid-cols-[220px_1fr] md:gap-16 lg:px-8">
+        <div className="grid aspect-square w-38 place-items-center overflow-hidden rounded-full border-3 border-primary bg-tint md:w-full">
+          {profile.photoUrl ? (
+            <img src={profile.photoUrl} alt={profile.name} className="size-full object-cover" />
+          ) : (
+            <span className="font-display text-5xl font-semibold" aria-hidden>
+              KB
+            </span>
+          )}
         </div>
-
-        <div className="lg:col-span-2 grid grid-cols-2 gap-3">
-          {profile.stats.map((s, i) => (
-            <Reveal
-              key={s.label}
-              delay={i * 0.06}
-              className="surface-card rounded-xl border border-border p-5 hover:border-primary/40 transition-colors"
-            >
-              <div className="text-3xl sm:text-4xl font-display font-semibold text-foreground">{s.value}</div>
-              <div className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">{s.label}</div>
-            </Reveal>
-          ))}
+        <div>
+          <h2 className="text-3xl font-semibold sm:text-4xl">{profile.aboutTitle}</h2>
+          <div className="mt-4 max-w-[66ch] space-y-3.5 text-muted-foreground">
+            {profile.about.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
         </div>
       </div>
-    </Section>
+    </section>
   );
 }

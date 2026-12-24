@@ -7,10 +7,10 @@ import { cn } from '@/lib/utils';
 
 const navLinks = [
   { name: 'About', href: '#about' },
-  { name: 'Skills', href: '#skills' },
+  { name: 'Work', href: '#projects' },
+  { name: 'Projects', href: '#personal-projects' },
   { name: 'Experience', href: '#experience' },
-  { name: 'Projects', href: '#projects' },
-  { name: 'Personal', href: '#personal-projects' },
+  { name: 'Skills', href: '#skills' },
   { name: 'Education', href: '#education' },
   { name: 'Contact', href: '#contact' },
 ];
@@ -52,7 +52,7 @@ export function Header() {
         isScrolled || menuOpen ? 'bg-background/80 backdrop-blur-xl border-b border-border' : 'bg-transparent',
       )}
     >
-      <div className="max-w-6xl mx-auto px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <a href="#home" className="flex items-center gap-2" aria-label={`${profile.name} — home`}>
             <span className="flex size-8 items-center justify-center rounded-md bg-primary text-primary-foreground font-display font-bold text-sm">

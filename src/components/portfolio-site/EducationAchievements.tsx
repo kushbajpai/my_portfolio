@@ -1,13 +1,12 @@
 import { Award, BadgeCheck, GraduationCap } from 'lucide-react';
 import { achievements, certifications, education } from '@/data/education';
-import { Reveal } from '@/components/ui/Reveal';
 import { Section } from './Section';
 
 export function EducationAchievements() {
   return (
-    <Section id="education" eyebrow="Foundations" title="Education & achievements">
+    <Section id="education" band title="Education & achievements">
       <div className="grid lg:grid-cols-2 gap-6">
-        <Reveal className="surface-card rounded-xl border border-border p-6">
+        <div className="surface-card rounded-xl border border-border p-6">
           <div className="flex items-center gap-3 mb-5">
             <span className="flex size-9 items-center justify-center rounded-full bg-primary/10 text-primary">
               <GraduationCap className="size-5" />
@@ -21,7 +20,7 @@ export function EducationAchievements() {
                   <p className="font-medium text-foreground">{e.degree}</p>
                   <p className="text-sm text-muted-foreground">{e.institution}</p>
                 </div>
-                <div className="text-xs font-mono text-muted-foreground sm:text-right">
+                <div className="text-xs text-muted-foreground sm:text-right">
                   <div>{e.period}</div>
                   <div className="text-primary">{e.score}</div>
                 </div>
@@ -42,13 +41,13 @@ export function EducationAchievements() {
                   <p className="font-medium text-foreground">{c.name}</p>
                   <p className="text-sm text-muted-foreground">{c.issuer}</p>
                 </div>
-                <div className="text-xs font-mono text-muted-foreground sm:text-right">{c.date}</div>
+                <div className="text-xs text-muted-foreground sm:text-right">{c.date}</div>
               </li>
             ))}
           </ul>
-        </Reveal>
+        </div>
 
-        <Reveal delay={0.08} className="surface-card rounded-xl border border-border p-6">
+        <div className="surface-card rounded-xl border border-border p-6">
           <div className="flex items-center gap-3 mb-5">
             <span className="flex size-9 items-center justify-center rounded-full bg-primary/10 text-primary">
               <Award className="size-5" />
@@ -63,7 +62,7 @@ export function EducationAchievements() {
               </li>
             ))}
           </ul>
-        </Reveal>
+        </div>
       </div>
     </Section>
   );

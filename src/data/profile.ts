@@ -3,9 +3,12 @@ export const profile = {
   firstName: 'Kushagra',
   lastName: 'Bajpai',
   role: 'Forward Deployed Engineer & AI Solution Architect',
-  statusPill: 'Forward Deployed Engineer · AI Solution Architect',
+  greeting: "Hi, I'm Kushagra Bajpai.",
+  headline: 'I take AI agents from prototype to production in banking.',
   heroSubheadline:
-    'Forward Deployed Engineer & AI Solution Architect — Shipping Production AI Agents, LLM Grounding (Redis/Elasticsearch) & Enterprise Integrations | Python, Java/Spring Boot.',
+    'Forward Deployed Engineer and AI Solution Architect in Mumbai, working in Python and Java/Spring Boot.',
+  /** Optional portrait for the About section, e.g. './kushagra.jpg' in public/. Shows the monogram when empty. */
+  photoUrl: '',
   location: 'Mumbai, India',
   email: 'kushagrabajpai@outlook.in',
   phone: '+91-9545030082',
@@ -17,16 +20,15 @@ export const profile = {
     kaggle: 'https://www.kaggle.com/kushagraai',
   },
   stats: [
-    { label: 'Years of experience', value: '13+' },
-    { label: 'Hours saved annually', value: '44K+' },
-    { label: 'Engineers mentored', value: '50+' },
-    { label: 'Efficiency gain', value: '40–50%' },
+    { value: '13+', label: 'years in banking and fintech systems' },
+    { value: '44K+', label: 'engineering hours saved a year (estimate)' },
+    { value: '40%', label: 'less email processing time' },
+    { value: '50+', label: 'engineers mentored' },
   ],
-  aboutTitle: 'AI Architect. Forward-Deployed Builder. Mentor.',
+  aboutTitle: 'AI architect, forward-deployed builder, mentor',
   about: [
-    "I'm a Forward Deployed Engineer and AI Solution Architect with 13+ years across Infosys (AmEx SAFEKEY & AML CADENCE), JPMorgan Chase (DocXpress), and Morgan Stanley (Smart Platform & Inbox Manager). I work directly with operations stakeholders across India, the US, and Europe to turn ambiguous business problems into production systems.",
-    "At Morgan Stanley I take GenAI agents (tool/function calling, structured outputs), Redis/Elasticsearch similarity grounding, and NLP pipelines from prototype to production — cutting email processing time by 40% and saving an estimated 44,000+ engineering hours annually.",
-    "I also scale AI-assisted engineering across a global group with Claude Code, GitHub Copilot, and OpenAI Codex, backed by responsible-AI validation gates: a secure-coding checklist, mandatory peer review, and automated test gating. Executive PGP in Machine Learning & AI (GenAI), IIIT Bangalore.",
+    'I work directly with operations teams across India, the US and Europe to turn ambiguous business problems into production systems. Today that means GenAI agents, search grounding and NLP pipelines at Morgan Stanley, after JPMorgan Chase and Infosys.',
+    'I also help a global engineering group use Claude Code, GitHub Copilot and OpenAI Codex safely, with a secure-coding checklist, mandatory peer review and automated test gates.',
   ],
   contact: {
     subheadline:

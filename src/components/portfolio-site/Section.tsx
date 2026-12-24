@@ -1,32 +1,22 @@
 import type { ReactNode } from 'react';
-import { Reveal } from '@/components/ui/Reveal';
+import { cn } from '@/lib/utils';
 
 interface SectionProps {
   id: string;
-  eyebrow?: string;
   title: string;
   description?: string;
+  /** Paints the full-width alternate background. */
+  band?: boolean;
   children: ReactNode;
-  className?: string;
 }
 
-export function Section({ id, eyebrow, title, description, children, className = '' }: SectionProps) {
+export function Section({ id, title, description, band, children }: SectionProps) {
   return (
-    <section id={id} className={`relative py-24 sm:py-32 scroll-mt-20 ${className}`}>
-      <div className="max-w-6xl mx-auto px-6 lg:px-8">
-        <Reveal className="max-w-2xl mb-14">
-          {eyebrow && (
-            <div className="inline-flex items-center gap-2 mb-4">
-              <span className="h-px w-8 bg-primary" />
-              <span className="text-xs font-mono uppercase tracking-[0.2em] text-primary">{eyebrow}</span>
-            </div>
-          )}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight">{title}</h2>
-          {description && (
-            <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">{description}</p>
-          )}
-        </Reveal>
-        {children}
+    <section id={id} className={cn('scroll-mt-16 py-16 sm:py-24', band && 'bg-band')}>
+      <div className="mx-auto max-w-6xl px-5 lg:px-8">
+        <h2 className="text-3xl font-semibold sm:text-4xl">{title}</h2>
+        {description && <p className="mt-3 max-w-[62ch] text-muted-foreground">{description}</p>}
+        <div className="mt-7">{children}</div>
       </div>
     </section>
   );

@@ -1,6 +1,7 @@
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { Hero } from '@/components/portfolio-site/Hero';
+import { Stats } from '@/components/portfolio-site/Stats';
 import { About } from '@/components/portfolio-site/About';
 import { Skills } from '@/components/portfolio-site/Skills';
 import { ExperienceTimeline } from '@/components/portfolio-site/ExperienceTimeline';
@@ -20,11 +21,12 @@ const App = () => (
     <Header />
     <main id="main-content" className="flex-1" tabIndex={-1}>
       <Hero />
+      <Stats />
       <About />
-      <Skills />
-      <ExperienceTimeline />
       <ProjectsGrid />
       <PersonalProjects />
+      <ExperienceTimeline />
+      <Skills />
       <EducationAchievements />
       <ContactSection />
     </main>

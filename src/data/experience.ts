@@ -52,3 +52,10 @@ export const experience = [
     stack: ['Java', 'J2EE', 'Spring MVC', 'SOAP', 'REST', 'jQuery'],
   },
 ];
+
+/** Timeline bar above the roles, oldest first. Width follows `months`. */
+export const careerSpans = [
+  { company: 'Infosys', years: '2013 to 2016', months: 38 },
+  { company: 'JPMorgan', years: '2016 to 2019', months: 34 },
+  { company: 'Morgan Stanley', years: '2019 to now', months: 87 },
+];

@@ -14,7 +14,7 @@ export function CaseStudyDialog({ project, onClose }: CaseStudyDialogProps) {
       <DialogContent>
         {project && (
           <div>
-            <p className="text-xs font-mono uppercase tracking-wider text-primary">{project.domain}</p>
+            <p className="text-sm text-primary">{project.domain}</p>
             <DialogTitle className="mt-2">{project.title}</DialogTitle>
             <DialogDescription className="mt-1">{project.company}</DialogDescription>
 
@@ -27,13 +27,20 @@ export function CaseStudyDialog({ project, onClose }: CaseStudyDialogProps) {
               ))}
             </div>
 
-            <h4 className="mt-6 text-sm font-mono uppercase tracking-wider text-primary">Context</h4>
+            <h3 className="mt-6 text-lg font-semibold">Context</h3>
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{project.caseStudy.context}</p>
 
-            <h4 className="mt-6 text-sm font-mono uppercase tracking-wider text-primary">My role</h4>
+            <h3 className="mt-6 text-lg font-semibold">My role</h3>
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{project.caseStudy.role}</p>
 
-            <h4 className="mt-6 text-sm font-mono uppercase tracking-wider text-primary">Architecture highlights</h4>
+            <h3 className="mt-6 text-lg font-semibold">Highlights</h3>
+            <ul className="mt-2 list-disc space-y-1 pl-4 text-sm text-muted-foreground">
+              {project.highlights.map((h) => (
+                <li key={h}>{h}</li>
+              ))}
+            </ul>
+
+            <h3 className="mt-6 text-lg font-semibold">Architecture</h3>
             <ul className="mt-2 space-y-2">
               {project.caseStudy.architecture.map((a) => (
                 <li key={a} className="flex gap-2 text-sm text-muted-foreground leading-relaxed">
@@ -45,7 +52,7 @@ export function CaseStudyDialog({ project, onClose }: CaseStudyDialogProps) {
 
             {project.caseStudy.limitations && (
               <>
-                <h4 className="mt-6 text-sm font-mono uppercase tracking-wider text-primary">Honest limitations</h4>
+                <h3 className="mt-6 text-lg font-semibold">Honest limitations</h3>
                 <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{project.caseStudy.limitations}</p>
               </>
             )}
