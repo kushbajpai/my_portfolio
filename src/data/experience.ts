@@ -3,7 +3,7 @@ export const experienceSubheadline =
 
 export const experience = [
   {
-    role: 'Software Engineering Lead (Director) / Manager',
+    role: 'Software Engineering Lead',
     company: 'Morgan Stanley Advantage Services',
     location: 'Mumbai, India',
     period: 'Oct 2019 — Present',
@@ -12,15 +12,15 @@ export const experience = [
       'Inbox Manager — Intelligent Email Processing & Automation',
     ],
     bullets: [
-      'Lead 4-5 engineers within a 12-15 engineer global team; architected Java/Spring Boot and Python (FastAPI) microservices that cut email processing time by 40% and save 44,000+ engineering hours annually.',
-      'Built LLM-powered workflows combining agentic tool/function-calling with prompt-engineered entity & intent-recognition, using structured output schemas and similarity-search grounding to improve extraction accuracy and reduce hallucination.',
+      'Lead 4-5 engineers within a 12-15 engineer global team; architected Java/Spring Boot and Python (FastAPI) microservices that cut email processing time by 40%.',
+      'Built LLM-powered workflows with LangChain, combining agentic tool/function-calling with prompt-engineered entity & intent-recognition, structured output schemas and similarity-search grounding.',
       'Designed and tuned Redis and Elasticsearch indices powering similarity search over historical case data for AI-assisted classification and grounding.',
       'Drove team-wide adoption of GitHub Copilot, Claude Code, and OpenAI Codex for refactoring, test generation and documentation — with a secure-coding checklist, mandatory peer review, and automated test gating.',
       'Set responsible-AI standards: data-sensitivity handling for LLM inputs/outputs and verification of AI-generated code, adopted across the global engineering group.',
       'Integrated NLP and GenAI for sentiment analysis, document summarization and anomaly detection across shared-operations workflows.',
       'Established CI/CD (Jenkins, GitHub Actions) and code-quality standards; integrated Microsoft D365 & Power Platform — recognized with the Center of Excellence Award for Innovation.',
     ],
-    stack: ['Java', 'Spring Boot', 'Python', 'FastAPI', 'LangChain', 'OpenAI', 'Redis', 'Elasticsearch', 'Kafka', 'React', 'Jenkins'],
+    stack: ['Java', 'Spring Boot', 'Python', 'FastAPI', 'LangChain', 'OpenAI', 'Redis', 'Elasticsearch', 'React', 'Jenkins'],
   },
   {
     role: 'Application Developer / Associate',
@@ -51,4 +51,11 @@ export const experience = [
     ],
     stack: ['Java', 'J2EE', 'Spring MVC', 'SOAP', 'REST', 'jQuery'],
   },
+];
+
+/** Timeline bar above the roles, oldest first. Width follows `months`. */
+export const careerSpans = [
+  { company: 'Infosys', years: '2013 to 2016', months: 38 },
+  { company: 'JPMorgan', years: '2016 to 2019', months: 34 },
+  { company: 'Morgan Stanley', years: '2019 to now', months: 87 },
 ];

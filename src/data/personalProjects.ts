@@ -2,13 +2,25 @@ import type { ShowcaseProject } from './projects';
 
 export type { ShowcaseProject };
 
+export interface PersonalProject extends ShowcaseProject {
+  category: 'ai' | 'backend' | 'app';
+}
+
+export const projectFilters: { id: PersonalProject['category'] | 'all'; label: string }[] = [
+  { id: 'all', label: 'All' },
+  { id: 'ai', label: 'Agents and RAG' },
+  { id: 'backend', label: 'Backend' },
+  { id: 'app', label: 'Apps' },
+];
+
 /**
  * Personal, public projects. Facts and figures are taken from each repository's own README.
  * Not included on purpose: forks, course assignments, empty/undocumented repos.
  */
-export const personalProjects: ShowcaseProject[] = [
+export const personalProjects: PersonalProject[] = [
   {
     title: 'TalentLens — RAG Resume Screener',
+    category: 'ai',
     company: 'Personal project',
     domain: 'RAG · Retrieval Engineering',
     description:
@@ -40,6 +52,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'GenAI Everyday Apps',
+    category: 'ai',
     company: 'Personal project',
     domain: 'GenAI · Production Patterns',
     description:
@@ -67,6 +80,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Agents From Scratch',
+    category: 'ai',
     company: 'Personal project',
     domain: 'Agentic AI · Evals',
     description:
@@ -95,7 +109,32 @@ export const personalProjects: ShowcaseProject[] = [
     },
   },
   {
+    title: 'Portfolio MCP Server',
+    category: 'ai',
+    company: 'Personal project',
+    domain: 'MCP · AI Integration',
+    description:
+      'Added a public MCP server to my portfolio using Lovable, with five read-only tools that let AI assistants query my profile and work.',
+    highlights: ['Five read-only tools', 'Structured tool results', 'Shares one data source with the site'],
+    stack: ['TypeScript', 'MCP', 'Lovable', 'Supabase Edge Functions'],
+    caseStudy: {
+      context:
+        'AI assistants usually have to scrape a portfolio page and guess its structure. This server gives them the same public content as data they can ask for directly.',
+      role: 'Owner — added the MCP server to my own portfolio by directing Lovable, which generated the code.',
+      architecture: [
+        'Five tools: get_profile, list_experience, list_projects, list_skills and list_education.',
+        'Every tool is annotated as read-only and idempotent, so an assistant can call it safely.',
+        'Tools return structured content as well as text, and read the same data files that render the site.',
+        'Runs as a Supabase Edge Function beside the React site.',
+      ],
+      metrics: [{ value: '5', label: 'read-only MCP tools' }],
+      limitations: 'The tools take no inputs yet, so an assistant receives a full list and filters it itself.',
+      links: [{ label: 'Live site', href: 'https://kushagrabajpai.lovable.app' }],
+    },
+  },
+  {
     title: 'LittleSteps — Parenting Mentor',
+    category: 'app',
     company: 'Personal project',
     domain: 'Consumer AI · Product',
     description:
@@ -126,6 +165,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Trade Position Service',
+    category: 'backend',
     company: 'Personal project',
     domain: 'Trading · Java Backend',
     description:
@@ -154,6 +194,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Deal Pipeline',
+    category: 'backend',
     company: 'Personal project',
     domain: 'FinTech · Full Stack',
     description:
@@ -181,6 +222,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'ShopAssist AI 2.0',
+    category: 'ai',
     company: 'Personal project',
     domain: 'Function Calling · Chatbot',
     description:
@@ -204,6 +246,7 @@ export const personalProjects: ShowcaseProject[] = [
   },
   {
     title: 'Plate & Pace',
+    category: 'app',
     company: 'Personal project',
     domain: 'AI-assisted Logging · Product',
     description:

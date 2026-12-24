@@ -11,7 +11,7 @@ if (existsSync(pdf)) rmSync(pdf);
 const file = join(dir, 'index.html');
 let html = readFileSync(file, 'utf8');
 const meta =
-  '<meta name="claude:search" content="A personal portfolio website for a software engineer and AI architect. Scroll through hero, about, skills, experience, enterprise projects, personal projects with architecture case-study popups, education and contact sections. Clean cyan-on-slate design with light and dark mode." />';
+  '<meta name="claude:search" content="A personal portfolio website for an applied AI engineer and AI solution architect. Step through an illustrated email automation pipeline, open architecture case studies for enterprise and personal projects, filter projects, see experience, skills and education, and draft a message. Dark slate with cyan, plus a light mode. Also a developer portfolio or resume site." />';
 if (!html.includes('claude:search')) {
   html = html.replace(/(<title>[\s\S]*?<\/title>)/, `$1\n    ${meta}`);
 }

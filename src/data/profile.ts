@@ -2,37 +2,40 @@ export const profile = {
   name: 'Kushagra Bajpai',
   firstName: 'Kushagra',
   lastName: 'Bajpai',
-  role: 'Forward Deployed Engineer & AI Solution Architect',
-  statusPill: 'Forward Deployed Engineer · AI Solution Architect',
+  role: 'Applied AI Engineer & AI Solution Architect',
+  greeting: "Hi, I'm Kushagra Bajpai.",
+  headline: 'I take AI agents from prototype to production in banking.',
   heroSubheadline:
-    'Forward Deployed Engineer & AI Solution Architect — Shipping Production AI Agents, LLM Grounding (Redis/Elasticsearch) & Enterprise Integrations | Python, Java/Spring Boot.',
+    'Applied AI Engineer and AI Solution Architect in Mumbai, working in Python and Java/Spring Boot.',
+  /** Optional portrait for the About section, e.g. './kushagra.jpg' in public/. Shows the monogram when empty. */
+  photoUrl: '',
   location: 'Mumbai, India',
   email: 'kushagrabajpai@outlook.in',
   phone: '+91-9545030082',
+  // Raise ?v= whenever the PDF changes, so browsers don't open a saved copy of the old one.
   // Overridable at build time (the Claude-artifact build points this at the GitHub raw PDF).
-  resumeUrl: (import.meta.env.VITE_RESUME_URL as string | undefined) || '/Kushagra_Bajpai_Resume.pdf',
+  resumeUrl: (import.meta.env.VITE_RESUME_URL as string | undefined) || '/Kushagra_Bajpai_Resume.pdf?v=3',
   socials: {
     linkedin: 'https://www.linkedin.com/in/kushbajpai/',
     github: 'https://github.com/kushbajpai',
     kaggle: 'https://www.kaggle.com/kushagraai',
   },
   stats: [
-    { label: 'Years of experience', value: '13+' },
-    { label: 'Hours saved annually', value: '44K+' },
-    { label: 'Engineers mentored', value: '50+' },
-    { label: 'Efficiency gain', value: '40–50%' },
+    { value: '13+', label: 'years in banking and fintech systems' },
+    { value: '44K+', label: 'estimated operations staff hours saved a year' },
+    { value: '40%', label: 'less email processing time' },
+    { value: '50+', label: 'engineers mentored' },
   ],
-  aboutTitle: 'AI Architect. Forward-Deployed Builder. Mentor.',
+  aboutTitle: 'I build AI systems alongside the teams who use them',
   about: [
-    "I'm a Forward Deployed Engineer and AI Solution Architect with 13+ years across Infosys (AmEx SAFEKEY & AML CADENCE), JPMorgan Chase (DocXpress), and Morgan Stanley (Smart Platform & Inbox Manager). I work directly with operations stakeholders across India, the US, and Europe to turn ambiguous business problems into production systems.",
-    "At Morgan Stanley I take GenAI agents (tool/function calling, structured outputs), Redis/Elasticsearch similarity grounding, and NLP pipelines from prototype to production — cutting email processing time by 40% and saving an estimated 44,000+ engineering hours annually.",
-    "I also scale AI-assisted engineering across a global group with Claude Code, GitHub Copilot, and OpenAI Codex, backed by responsible-AI validation gates: a secure-coding checklist, mandatory peer review, and automated test gating. Executive PGP in Machine Learning & AI (GenAI), IIIT Bangalore.",
+    'I work directly with operations teams across India, the US and Europe to turn ambiguous business problems into production systems. Today that means GenAI agents, search grounding and NLP pipelines at Morgan Stanley, after JPMorgan Chase and Infosys.',
+    'I also help a global engineering group use Claude Code, GitHub Copilot and OpenAI Codex safely, with a secure-coding checklist, mandatory peer review and automated test gates.',
   ],
   contact: {
     subheadline:
-      'Open to Forward Deployed Engineering, AI Solution Architecture, and 0-to-1 production GenAI engagements.',
+      'Tell me about the problem you want to solve with AI.',
     currently:
-      'Software Engineering Lead shipping production GenAI automation at Morgan Stanley. Open to conversations on Forward Deployed Engineering, AI Solution Architecture, Agentic AI/RAG in regulated environments, and enterprise Java + Python integrations.',
+      'I build production GenAI automation at Morgan Stanley: AI agents, RAG in a regulated environment, and Java and Python integrations.',
   },
-  footerRoleLine: 'Forward Deployed Engineer & AI Solution Architect · Mumbai, India',
+  footerRoleLine: 'Applied AI Engineer & AI Solution Architect · Mumbai, India',
 };

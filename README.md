@@ -1,8 +1,8 @@
 # Kushagra Bajpai — Portfolio
 
-Personal portfolio for **Kushagra Bajpai — Forward Deployed Engineer & AI Solution Architect** (13+ years, FinTech & banking).
+Personal portfolio for **Kushagra Bajpai — Applied AI Engineer & AI Solution Architect** (13+ years, FinTech & banking).
 
-Built with **React 18 · TypeScript · Vite · Tailwind CSS v4 · Framer Motion · Radix UI**. Originally scaffolded in [Lovable](https://lovable.dev/projects/6634b09c-fe1f-4d41-9270-1559a47b653e); this repository is the clean, self-contained source you can run anywhere.
+Built with **React 18 · TypeScript · Vite · Tailwind CSS v4 · Radix UI**. Originally scaffolded in [Lovable](https://lovable.dev/projects/6634b09c-fe1f-4d41-9270-1559a47b653e); this repository is the clean, self-contained source you can run anywhere.
 
 ## Live demo
 
@@ -37,16 +37,17 @@ public/
   favicon.svg, robots.txt
 src/
   data/                        ← ALL site content lives here (edit these, not the components)
-    profile.ts                 hero, about, stats, socials, contact, footer copy
-    skills.ts                  skill groups & pills (order = display order)
+    profile.ts                 hero, about, key figures, socials, contact, footer copy
+    pipeline.ts                hero email-pipeline walkthrough
+    skills.ts                  skill groups (order = display order)
     experience.ts              timeline + subheadline
     projects.ts                enterprise project cards + case-study modal content
     personalProjects.ts        personal/public GitHub projects (same shape + repoUrl)
     education.ts               education, certifications, achievements
   components/
-    portfolio-site/            Hero, About, Skills, ExperienceTimeline, ProjectsGrid, ...
+    portfolio-site/            Hero, PipelineDemo, Stats, ProjectsGrid, ContactForm, ...
     layout/                    Header, Footer, ThemeToggle
-    ui/                        button, dialog, Reveal (scroll animation), KaggleIcon
+    ui/                        button, dialog, Disclosure (tap-to-open row), KaggleIcon
   index.css                    design tokens (light/dark) and utilities
 index.html                     <title>, description, Open Graph / Twitter meta, JSON-LD
 docs/                          guides (see below)
@@ -61,8 +62,9 @@ docs/                          guides (see below)
 
 ## Design notes
 
-- **Hero surname is always visible.** `.text-gradient` uses a solid accent colour as its base, with an explicit-hex gradient layered on only where `background-clip: text` is supported. (The old version wrapped an already-complete `hsl(...)` variable in a second `hsl()`, which made the gradient invalid and the text transparent.)
-- **No scroll-gated mounting.** Every section is in the DOM on first load, so anchor links and Ctrl+F always work. Scroll animations only nudge opacity (0.4 → 1) and position.
+- **The hero shows the work.** A five-step walkthrough of an email-automation pipeline, with an invented message.
+- **Nothing waits for a scroll.** Every section is in the DOM and fully visible on load. Long details sit in native `<details>` rows.
+- **The contact form has no backend.** It prepares a `mailto:` link for the visitor to send.
 - **Projects open an architecture case-study modal** (context, role, architecture highlights, metrics, links). Only metrics that appear on the resume are shown; confidential enterprise work shows a note instead of links.
 - **SEO** is static in `index.html` (no JS needed for crawlers). No default Lovable `og:image` or `@lovable_dev` tag.
 - Accessible by default: skip link, labelled icon links/buttons, focus rings, `prefers-reduced-motion`.
@@ -70,7 +72,7 @@ docs/                          guides (see below)
 ## Testing checklist
 
 1. `npm run dev` and open http://localhost:8080.
-2. Toggle light/dark — "Bajpai" must be clearly visible in both, on desktop and a narrow (mobile) viewport.
+2. Toggle light/dark and check both on desktop and a narrow (mobile) viewport. Step through the hero walkthrough.
 3. Click each nav link; use Ctrl+F for text from every section (e.g. "Elasticsearch", "Certifications").
 4. Open a project card → case-study modal; close with Esc, the X, or by clicking outside.
 5. "Download Resume" (hero + contact) opens `/Kushagra_Bajpai_Resume.pdf` in a new tab.

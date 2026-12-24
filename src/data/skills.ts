@@ -1,6 +1,14 @@
-export const skillGroups = [
+interface SkillGroup {
+  title: string;
+  /** Titles from projects.ts / personalProjects.ts whose stack or case study uses skills in this group. */
+  usedIn?: string[];
+  items: string[];
+}
+
+export const skillGroups: SkillGroup[] = [
   {
     title: 'AI / ML & Agentic Architecture',
+    usedIn: ['Smart Platform', 'TalentLens — RAG Resume Screener', 'Agents From Scratch', 'Portfolio MCP Server'],
     items: [
       'Agentic AI',
       'Tool/Function Calling',
@@ -8,8 +16,10 @@ export const skillGroups = [
       'RAG',
       'Similarity Search Grounding',
       'Model Context Protocol (MCP)',
+      'LLM Evaluation',
       'Prompt Engineering',
       'LangChain',
+      'LangGraph',
       'OpenAI',
       'NLP',
       'Scikit-learn',
@@ -23,10 +33,12 @@ export const skillGroups = [
   },
   {
     title: 'Languages',
-    items: ['Python', 'Java 11+', 'JavaScript', 'SQL'],
+    usedIn: ['Inbox Manager', 'GenAI Everyday Apps'],
+    items: ['Python', 'Java 11+', 'JavaScript', 'TypeScript', 'SQL'],
   },
   {
     title: 'Java & Enterprise Backend',
+    usedIn: ['Inbox Manager', 'Trade Position Service'],
     items: [
       'Spring Boot',
       'Spring MVC',
@@ -42,18 +54,22 @@ export const skillGroups = [
   },
   {
     title: 'Databases & Search Grounding',
-    items: ['Elasticsearch', 'Redis', 'MongoDB', 'DB2', 'Greenplum'],
+    usedIn: ['Smart Platform', 'Inbox Manager', 'TalentLens — RAG Resume Screener', 'Trade Position Service'],
+    items: ['Elasticsearch', 'Redis', 'PostgreSQL', 'ChromaDB'],
   },
   {
-    title: 'Cloud & Enterprise Integration',
-    items: ['AWS', 'Azure', 'Kubernetes', 'Docker', 'Microsoft D365', 'Power Platform', 'GitHub Actions', 'Jenkins'],
+    title: 'Delivery & Enterprise Integration',
+    usedIn: ['Smart Platform', 'Trade Position Service', 'Deal Pipeline'],
+    items: ['Docker', 'Microsoft D365', 'Power Platform', 'GitHub Actions', 'Jenkins'],
   },
   {
-    title: 'Messaging & Observability',
-    items: ['Kafka', 'MQ', 'Splunk', 'OpenTelemetry', 'Distributed Tracing', 'Logging & Metrics'],
+    title: 'Monitoring',
+    usedIn: ['Trade Position Service'],
+    items: ['Prometheus', 'Structured Logging'],
   },
   {
     title: 'Frontend',
-    items: ['React.js', 'Context', 'Redux', 'React Query', 'Hooks', 'Angular 12+'],
+    usedIn: ['DocXpress', 'Deal Pipeline', 'LittleSteps — Parenting Mentor'],
+    items: ['React', 'React Query', 'Angular'],
   },
 ];

@@ -1,4 +1,4 @@
-export const education = [
+export const education: { degree: string; institution: string; period: string; score?: string }[] = [
   {
     degree: 'Executive PGP in Machine Learning & AI (GenAI Specialization)',
     institution: 'IIIT Bangalore',
@@ -9,7 +9,6 @@ export const education = [
     degree: 'B.Tech in Computer Science & Engineering',
     institution: 'JSS Academy of Technical Education, Noida',
     period: '2009 — 2013',
-    score: '67.8%',
   },
 ];
 
@@ -23,7 +22,7 @@ export const certifications = [
 ];
 
 export const achievements = [
-  'Improved operational efficiency by 40–50%, saving an estimated 44,000+ engineering hours annually through production AI-driven automation.',
+  'Cut email processing time by 40% with production AI automation at Morgan Stanley.',
   'Partnered with global stakeholders across India, the US, and Europe to take enterprise GenAI and workflow automation from 0-to-1 into production.',
   'Awarded the Center of Excellence Award for Innovation at Morgan Stanley for impactful AI and enterprise integration solutions.',
   'Upskilled 50+ engineers in Java, Python, Data Science, and AI-assisted engineering practices through internal workshops.',
