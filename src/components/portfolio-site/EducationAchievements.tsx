@@ -4,7 +4,7 @@ import { Section } from './Section';
 
 export function EducationAchievements() {
   return (
-    <Section id="education" band title="Education & achievements">
+    <Section id="education" title="Education & achievements">
       <div className="grid lg:grid-cols-2 gap-6">
         <div className="surface-card rounded-xl border border-border p-6">
           <div className="flex items-center gap-3 mb-5">

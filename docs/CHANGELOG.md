@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+- New section after the key figures: four focus areas that open the matching case studies (`src/data/focusAreas.ts`).
+- New Guides section linking to the agent lessons and ML guides on GitHub (`src/data/guides.ts`).
+- The header uses the menu button below 1024px, to fit the extra link.
+
 ## 2.0.0 — Redesign
 - New hero: greeting, one-line headline, and a tappable email-pipeline walkthrough (`src/data/pipeline.ts`; the message is invented).
 - Key figures sit directly under the hero. About is shorter and takes an optional photo (`profile.photoUrl`).

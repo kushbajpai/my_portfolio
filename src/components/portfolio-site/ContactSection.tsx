@@ -15,7 +15,7 @@ export function ContactSection() {
   ];
 
   return (
-    <Section id="contact" title="Let's build something" description={profile.contact.subheadline}>
+    <Section id="contact" band title="Let's build something" description={profile.contact.subheadline}>
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <div>
           <address className="space-y-1 not-italic">

@@ -11,6 +11,7 @@ const navLinks = [
   { name: 'Projects', href: '#personal-projects' },
   { name: 'Experience', href: '#experience' },
   { name: 'Skills', href: '#skills' },
+  { name: 'Guides', href: '#guides' },
   { name: 'Education', href: '#education' },
   { name: 'Contact', href: '#contact' },
 ];
@@ -63,7 +64,7 @@ export function Header() {
             </span>
           </a>
 
-          <nav className="hidden md:flex items-center gap-1" aria-label="Primary">
+          <nav className="hidden lg:flex items-center gap-1" aria-label="Primary">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.slice(1);
               return (
@@ -86,7 +87,7 @@ export function Header() {
             </div>
           </nav>
 
-          <div className="md:hidden flex items-center gap-1">
+          <div className="lg:hidden flex items-center gap-1">
             <ThemeToggle />
             <Button
               variant="ghost"
@@ -102,7 +103,7 @@ export function Header() {
         </div>
 
         {menuOpen && (
-          <nav id="mobile-nav" aria-label="Mobile" className="md:hidden flex flex-col gap-1 pb-4">
+          <nav id="mobile-nav" aria-label="Mobile" className="lg:hidden flex flex-col gap-1 pb-4">
             {navLinks.map((link) => (
               <a
                 key={link.href}
