@@ -41,7 +41,7 @@ export const showcaseProjects: ShowcaseProject[] = [
       architecture: [
         'Agentic workflows combining tool/function-calling components with prompt-engineered entity and intent recognition.',
         'Structured output schemas to keep LLM responses machine-verifiable and safe to hand to downstream systems.',
-        'Redis and Elasticsearch indices tuned for low-latency similarity search over historical case data, grounding LLM outputs to reduce hallucination.',
+        'Redis and Elasticsearch indices tuned for low-latency similarity search over historical case data, so LLM outputs are grounded in relevant past cases.',
         'Java/Spring Boot and Python (FastAPI) microservices integrated with Microsoft D365, Power Platform and core operational pipelines.',
         'Jenkins / GitHub Actions CI/CD with automated test gating and a secure-coding checklist for AI-assisted code.',
       ],
@@ -59,16 +59,16 @@ export const showcaseProjects: ShowcaseProject[] = [
     description:
       'Intelligent email processing engine that parses, classifies and routes operational mail in real time — cutting manual handling time by 40%.',
     highlights: ['Intent & entity recognition', 'Sentiment analysis', 'EWS integration'],
-    stack: ['Python', 'Java', 'Spring Boot', 'NLP', 'Kafka'],
+    stack: ['Python', 'Java', 'Spring Boot', 'NLP'],
     caseStudy: {
       context:
         'Operational mailboxes were a manual bottleneck: every email had to be read, understood, classified and routed by a person. Inbox Manager automates that path end to end.',
       role: 'Software Engineering Lead — designed the AI pipeline and service architecture, and led the pod that shipped it.',
       architecture: [
         'Prompt-engineered intent and entity-recognition models extract what each email is asking for.',
-        'Similarity-search grounding over historical cases (Redis / Elasticsearch) supports classification and improves accuracy.',
+        'Similarity-search grounding over historical cases (Redis / Elasticsearch) supports classification.',
         'NLP and GenAI components for sentiment analysis and document summarization alongside anomaly detection.',
-        'Exchange Web Services (EWS) integration for mailbox access; Kafka-based event flow between services.',
+        'Exchange Web Services (EWS) integration for mailbox access.',
         'Java/Spring Boot and Python (FastAPI) microservices behind the pipeline.',
       ],
       metrics: [

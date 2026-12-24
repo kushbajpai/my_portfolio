@@ -109,6 +109,30 @@ export const personalProjects: PersonalProject[] = [
     },
   },
   {
+    title: 'Portfolio MCP Server',
+    category: 'ai',
+    company: 'Personal project',
+    domain: 'MCP · AI Integration',
+    description:
+      'A Model Context Protocol server that lets AI assistants query my profile, experience, projects, skills and education as structured data.',
+    highlights: ['Five read-only tools', 'Structured tool results', 'Shares one data source with the site'],
+    stack: ['TypeScript', 'MCP', 'Lovable', 'Supabase Edge Functions'],
+    caseStudy: {
+      context:
+        'AI assistants usually have to scrape a portfolio page and guess its structure. This server gives them the same public content as data they can ask for directly.',
+      role: 'Author — created the MCP tools for my own portfolio, using Lovable\'s MCP tooling.',
+      architecture: [
+        'Five tools: get_profile, list_experience, list_projects, list_skills and list_education.',
+        'Every tool is annotated as read-only and idempotent, so an assistant can call it safely.',
+        'Tools return structured content as well as text, and read the same data files that render the site.',
+        'Runs as a Supabase Edge Function beside the React site.',
+      ],
+      metrics: [{ value: '5', label: 'read-only MCP tools' }],
+      limitations: 'The tools take no inputs yet, so an assistant receives a full list and filters it itself.',
+      links: [{ label: 'Live site', href: 'https://kushagrabajpai.lovable.app' }],
+    },
+  },
+  {
     title: 'LittleSteps — Parenting Mentor',
     category: 'app',
     company: 'Personal project',
