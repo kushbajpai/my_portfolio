@@ -5,7 +5,7 @@ import { PipelineDemo } from './PipelineDemo';
 
 export function Hero() {
   return (
-    <section id="home" className="pt-28 pb-16 sm:pt-36 sm:pb-24">
+    <section id="home" className="pt-28 pb-8 sm:pt-36 sm:pb-10">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 lg:grid-cols-2 lg:gap-16 lg:px-8">
         <div>
           <p className="mb-2.5 font-display text-xl font-medium text-primary">{profile.greeting}</p>
@@ -26,6 +26,16 @@ export function Hero() {
           </div>
         </div>
         <PipelineDemo />
+      </div>
+      <div className="mx-auto mt-12 max-w-6xl px-5 sm:mt-20 lg:px-8">
+        <p className="flex flex-wrap items-baseline gap-x-8 gap-y-1 border-t border-border pt-5">
+          <span className="w-full text-[15px] text-muted-foreground sm:w-auto">Where I've worked</span>
+          {profile.employers.map((name) => (
+            <span key={name} className="font-display text-lg font-medium">
+              {name}
+            </span>
+          ))}
+        </p>
       </div>
     </section>
   );

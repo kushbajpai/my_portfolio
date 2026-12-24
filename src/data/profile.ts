@@ -20,6 +20,8 @@ export const profile = {
     github: 'https://github.com/kushbajpai',
     kaggle: 'https://www.kaggle.com/kushagraai',
   },
+  /** Shown in a row under the hero, newest first. */
+  employers: ['Morgan Stanley', 'JPMorgan Chase', 'Infosys'],
   stats: [
     { value: '13+', label: 'years in banking and fintech systems' },
     { value: '44K+', label: 'estimated operations staff hours saved a year' },
