@@ -46,7 +46,6 @@ export const showcaseProjects: ShowcaseProject[] = [
         'Jenkins / GitHub Actions CI/CD with automated test gating and a secure-coding checklist for AI-assisted code.',
       ],
       metrics: [
-        { value: '44K+', label: 'estimated operations staff hours saved a year' },
         { value: '3 regions', label: 'India, US and Europe stakeholders' },
         { value: '12–15', label: 'engineer global group' },
       ],

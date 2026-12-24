@@ -114,13 +114,13 @@ export const personalProjects: PersonalProject[] = [
     company: 'Personal project',
     domain: 'MCP · AI Integration',
     description:
-      'A Model Context Protocol server that lets AI assistants query my profile, experience, projects, skills and education as structured data.',
+      'Added a public MCP server to my portfolio using Lovable, with five read-only tools that let AI assistants query my profile and work.',
     highlights: ['Five read-only tools', 'Structured tool results', 'Shares one data source with the site'],
     stack: ['TypeScript', 'MCP', 'Lovable', 'Supabase Edge Functions'],
     caseStudy: {
       context:
         'AI assistants usually have to scrape a portfolio page and guess its structure. This server gives them the same public content as data they can ask for directly.',
-      role: 'Author — created the MCP tools for my own portfolio, using Lovable\'s MCP tooling.',
+      role: 'Owner — added the MCP server to my own portfolio by directing Lovable, which generated the code.',
       architecture: [
         'Five tools: get_profile, list_experience, list_projects, list_skills and list_education.',
         'Every tool is annotated as read-only and idempotent, so an assistant can call it safely.',
