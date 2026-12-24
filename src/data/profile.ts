@@ -21,8 +21,8 @@ export const profile = {
   },
   stats: [
     { value: '13+', label: 'years in banking and fintech systems' },
+    { value: '44K+', label: 'estimated operations staff hours saved a year' },
     { value: '40%', label: 'less email processing time' },
-    { value: '3', label: 'regions partnered with: India, US and Europe' },
     { value: '50+', label: 'engineers mentored' },
   ],
   aboutTitle: 'I build AI systems alongside the teams who use them',

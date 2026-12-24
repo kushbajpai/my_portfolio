@@ -7,7 +7,7 @@
 - Personal projects can be filtered by category and link to a live app where there is one.
 - Contact form prepares an email (no backend; nothing is sent by the site).
 - Dark by default; the toggle switches to light. Case studies keep all previous content and now list the highlights.
-- Claims tightened after a resume review: one 40% figure (the 40–50% range is gone), the 44,000 hours estimate removed, current title leads and Forward Deployed Engineer / AI Architect are stated as target roles, skill groups link to projects that use them. Skills with no supporting work or project on the site are not listed: AWS, Azure, Kubernetes, Kafka, MQ, Splunk, OpenTelemetry, distributed tracing, MongoDB, DB2, Greenplum, Redux. Add them back with the work that shows them.
+- Claims tightened after a resume review: one 40% figure (the 40–50% range is gone), "operations staff hours" instead of "engineering hours", current title leads and Forward Deployed Engineer / AI Architect are stated as target roles, skill groups link to projects that use them. Skills with no supporting work or project on the site are not listed: AWS, Azure, Kubernetes, Kafka, MQ, Splunk, OpenTelemetry, distributed tracing, MongoDB, DB2, Greenplum, Redux. Add them back with the work that shows them.
 - New personal project: Portfolio MCP Server, described as added using Lovable. Unmeasured accuracy and hallucination claims removed.
 - Resume PDF replaced with the reviewed version.
 - Removed scroll animations and the `framer-motion` dependency.
