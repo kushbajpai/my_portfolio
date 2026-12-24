@@ -12,8 +12,9 @@ export const profile = {
   location: 'Mumbai, India',
   email: 'kushagrabajpai@outlook.in',
   phone: '+91-9545030082',
+  // Raise ?v= whenever the PDF changes, so browsers don't open a saved copy of the old one.
   // Overridable at build time (the Claude-artifact build points this at the GitHub raw PDF).
-  resumeUrl: (import.meta.env.VITE_RESUME_URL as string | undefined) || '/Kushagra_Bajpai_Resume.pdf',
+  resumeUrl: (import.meta.env.VITE_RESUME_URL as string | undefined) || '/Kushagra_Bajpai_Resume.pdf?v=2',
   socials: {
     linkedin: 'https://www.linkedin.com/in/kushbajpai/',
     github: 'https://github.com/kushbajpai',
