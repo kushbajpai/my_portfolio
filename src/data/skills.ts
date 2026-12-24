@@ -20,6 +20,7 @@ export const skillGroups: SkillGroup[] = [
       'OpenAI',
       'NLP',
       'Scikit-learn',
+      'NumPy',
       'Pandas',
     ],
   },
