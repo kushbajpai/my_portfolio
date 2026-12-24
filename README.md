@@ -1,6 +1,6 @@
 # Kushagra Bajpai — Portfolio
 
-Personal portfolio for **Kushagra Bajpai — Software Engineering Lead, production AI & enterprise systems** (13+ years, FinTech & banking).
+Personal portfolio for **Kushagra Bajpai — Applied AI Engineer & AI Solution Architect** (13+ years, FinTech & banking).
 
 Built with **React 18 · TypeScript · Vite · Tailwind CSS v4 · Radix UI**. Originally scaffolded in [Lovable](https://lovable.dev/projects/6634b09c-fe1f-4d41-9270-1559a47b653e); this repository is the clean, self-contained source you can run anywhere.
 

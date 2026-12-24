@@ -2,11 +2,11 @@ export const profile = {
   name: 'Kushagra Bajpai',
   firstName: 'Kushagra',
   lastName: 'Bajpai',
-  role: 'Software Engineering Lead',
+  role: 'Applied AI Engineer & AI Solution Architect',
   greeting: "Hi, I'm Kushagra Bajpai.",
   headline: 'I take AI agents from prototype to production in banking.',
   heroSubheadline:
-    'Software Engineering Lead in Mumbai, working in Python and Java/Spring Boot. Open to Forward Deployed Engineer and AI Architect roles.',
+    'Applied AI Engineer and AI Solution Architect in Mumbai, working in Python and Java/Spring Boot.',
   /** Optional portrait for the About section, e.g. './kushagra.jpg' in public/. Shows the monogram when empty. */
   photoUrl: '',
   location: 'Mumbai, India',
@@ -14,7 +14,7 @@ export const profile = {
   phone: '+91-9545030082',
   // Raise ?v= whenever the PDF changes, so browsers don't open a saved copy of the old one.
   // Overridable at build time (the Claude-artifact build points this at the GitHub raw PDF).
-  resumeUrl: (import.meta.env.VITE_RESUME_URL as string | undefined) || '/Kushagra_Bajpai_Resume.pdf?v=2',
+  resumeUrl: (import.meta.env.VITE_RESUME_URL as string | undefined) || '/Kushagra_Bajpai_Resume.pdf?v=3',
   socials: {
     linkedin: 'https://www.linkedin.com/in/kushbajpai/',
     github: 'https://github.com/kushbajpai',
@@ -35,9 +35,9 @@ export const profile = {
   ],
   contact: {
     subheadline:
-      'Open to Forward Deployed Engineering, AI Solution Architecture, and 0-to-1 production GenAI engagements.',
+      'Tell me about the problem you want to solve with AI.',
     currently:
-      'Software Engineering Lead shipping production GenAI automation at Morgan Stanley. Open to conversations on Forward Deployed Engineering, AI Solution Architecture, Agentic AI/RAG in regulated environments, and enterprise Java + Python integrations.',
+      'I build production GenAI automation at Morgan Stanley: AI agents, RAG in a regulated environment, and Java and Python integrations.',
   },
-  footerRoleLine: 'Software Engineering Lead · Mumbai, India',
+  footerRoleLine: 'Applied AI Engineer & AI Solution Architect · Mumbai, India',
 };
